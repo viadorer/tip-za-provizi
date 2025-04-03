@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Můj účet - TipZaOdměnu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Dodatečné styly pro přihlašovací stránku */
+        .login-section {
+            padding: 150px 0 80px;
+            background-color: var(--background-color);
+        }
+        
+        .login-container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: white;
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+        }
+        
+        .login-tabs {
+            display: flex;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .login-tab {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: var(--transition);
+        }
+        
+        .login-tab.active {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--primary-color);
+        }
+        
+        .login-form {
+            display: none;
+        }
+        
+        .login-form.active {
+            display: block;
+        }
+        
+        .forgot-password {
+            text-align: right;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .form-submit {
+            margin-top: 20px;
+        }
+        
+        .login-divider {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+        }
+        
+        .login-divider:before,
+        .login-divider:after {
+            content: "";
+            flex-grow: 1;
+            height: 1px;
+            background-color: #ddd;
+        }
+        
+        .login-divider span {
+            padding: 0 10px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        .social-login {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .social-btn {
+            flex: 0 0 48%;
+            padding: 10px;
+            text-align: center;
+            border-radius: var(--border-radius);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .social-btn.facebook {
+            background-color: #3b5998;
+        }
+        
+        .social-btn.google {
+            background-color: #db4437;
+        }
+        
+        .social-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Hlavní navigace -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">TipZaOdměnu.cz</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#jak-to-funguje">Jak to funguje</a></li>
+                <li><a href="index.html#kolik-dostanes">Kolik dostaneš</a></li>
+                <li><a href="index.html#kde-najit">Kde najít příležitost</a></li>
+                <li><a href="index.html#uspesni-tipari">Úspěšní tipaři</a></li>
+                <li><a href="index.html#formular">Dát tip</a></li>
+                <li><a href="faq.html" class="nav-button">Časté otázky</a></li>
+                <li><a href="login.html" class="nav-button primary">Můj účet</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login sekce -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <h2 style="margin-bottom: 20px;">TVÉ TIPY A ODMĚNY NA JEDNOM MÍSTĚ</h2>
+                
+                <div class="login-tabs">
+                    <div class="login-tab active" data-tab="login">Přihlášení</div>
+                    <div class="login-tab" data-tab="register">Registrace</div>
+                </div>
+                
+                <!-- Přihlašovací formulář -->
+                <form class="login-form active" id="login-form">
+                    <div class="form-group">
+                        <label for="login-email">E-mail*</label>
+                        <input type="email" id="login-email" name="login-email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password">Heslo*</label>
+                        <input type="password" id="login-password" name="login-password" required>
+                    </div>
+                    
+                    <div class="forgot-password">
+                        <a href="#">Zapomenuté heslo?</a>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="cta-button full-width">PŘIHLÁSIT SE</button>
+                    </div>
+                    
+                    <div class="login-divider">
+                        <span>NEBO</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <div class="social-btn facebook">
+                            <i class="fab fa-facebook-f"></i> Facebook
+                        </div>
+                        <div class="social-btn google">
+                            <i class="fab fa-google"></i> Google
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- Registrační formulář -->
+                <form class="login-form" id="register-form">
+                    <div class="form-group">
+                        <label for="register-name">Jméno a příjmení*</label>
+                        <input type="text" id="register-name" name="register-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-email">E-mail*</label>
+                        <input type="email" id="register-email" name="register-email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-phone">Telefon*</label>
+                        <input type="tel" id="register-phone" name="register-phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-password">Heslo*</label>
+                        <input type="password" id="register-password" name="register-password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="register-password-confirm">Potvrzení hesla*</label>
+                        <input type="password" id="register-password-confirm" name="register-password-confirm" required>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="register-terms" name="register-terms" required>
+                        <label for="register-terms">Souhlasím s obchodními podmínkami*</label>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="cta-button full-width">VYTVOŘIT ÚČET</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Kontakty</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +420 XXX XXX XXX</li>
+                        <li><i class="fas fa-envelope"></i> info@tipzaodmenu.cz</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ulice, Město</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Rychlé odkazy</h3>
+                    <ul>
+                        <li><a href="index.html#jak-to-funguje">Jak to funguje</a></li>
+                        <li><a href="index.html#kolik-dostanes">Kalkulačka odměny</a></li>
+                        <li><a href="index.html#uspesni-tipari">Úspěšné příběhy</a></li>
+                        <li><a href="faq.html">Často kladené dotazy</a></li>
+                        <li><a href="#">Věrnostní program</a></li>
+                        <li><a href="#">O nás</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Právní informace</h3>
+                    <ul>
+                        <li><a href="#">Zásady ochrany osobních údajů</a></li>
+                        <li><a href="#">Obchodní podmínky</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Sleduj nás</h3>
+                    <div class="social-media">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 TipZaOdměnu.cz - Všechna práva vyhrazena</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile navigation toggle
+            const burger = document.querySelector('.burger');
+            const nav = document.querySelector('.nav-links');
+            
+            if (burger) {
+                burger.addEventListener('click', function() {
+                    nav.classList.toggle('active');
+                    burger.classList.toggle('toggle');
+                });
+            }
+            
+            // Login tabs functionality
+            const loginTabs = document.querySelectorAll('.login-tab');
+            const loginForms = document.querySelectorAll('.login-form');
+            
+            loginTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const targetFormId = this.getAttribute('data-tab');
+                    
+                    // Remove active class from all tabs and forms
+                    loginTabs.forEach(t => t.classList.remove('active'));
+                    loginForms.forEach(f => f.classList.remove('active'));
+                    
+                    // Add active class to current tab and form
+                    this.classList.add('active');
+                    document.getElementById(targetFormId + '-form').classList.add('active');
+                });
+            });
+            
+            // Form validation
+            const loginForm = document.getElementById('login-form');
+            const registerForm = document.getElementById('register-form');
+            
+            if (loginForm) {
+                loginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Funkce přihlášení bude brzy k dispozici!');
+                });
+            }
+            
+            if (registerForm) {
+                registerForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Basic password matching validation
+                    const password = document.getElementById('register-password').value;
+                    const passwordConfirm = document.getElementById('register-password-confirm').value;
+                    
+                    if (password !== passwordConfirm) {
+                        alert('Hesla se neshodují!');
+                        return;
+                    }
+                    
+                    alert('Registrace byla úspěšná! Nyní se můžete přihlásit.');
+                    
+                    // Switch to login tab after successful registration
+                    loginTabs[0].click();
+                    registerForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

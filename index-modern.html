@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TipZaOdměnu.cz - Tipy na výhodné nákupy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/modern-style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Navigace -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="navbar-logo">TipZaOdměnu</a>
+            <div class="navbar-links">
+                <a href="#jak-to-funguje" class="navbar-link">Jak to funguje</a>
+                <a href="#uspesne-tipy" class="navbar-link">Úspěšné tipy</a>
+                <a href="#formular" class="navbar-link">Poslat tip</a>
+                <a href="#faq" class="navbar-link">FAQ</a>
+            </div>
+            <a href="#formular" class="navbar-cta">Mám tip</a>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero sekce -->
+    <section class="hero" id="home">
+        <img src="img/hero-background.jpg" alt="Hero pozadí" class="hero-background">
+        <div class="hero-content">
+            <h1 class="hero-title">Sdílejte své tipy a <span class="highlight">získejte odměnu</span></h1>
+            <p class="hero-subtitle">Našli jste výhodný produkt nebo službu? Podělte se o svůj tip a pokud na jeho základě někdo nakoupí, dostanete finanční odměnu.</p>
+            <div class="hero-buttons">
+                <a href="#formular" class="btn btn-primary btn-large">Mám tip</a>
+                <a href="#jak-to-funguje" class="btn btn-secondary btn-large">Jak to funguje</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number">1590+</div>
+                    <div class="hero-stat-text">Sdílených tipů</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">870+</div>
+                    <div class="hero-stat-text">Realizovaných nákupů</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number">365 000 Kč</div>
+                    <div class="hero-stat-text">Vyplaceno tipsařům</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jak to funguje sekce -->
+    <section class="features" id="jak-to-funguje">
+        <div class="container">
+            <div class="features-header">
+                <h2 class="features-title">Jak to funguje</h2>
+                <p class="features-subtitle">Jednoduchý proces ve třech krocích, jak sdílet tipy a získat odměnu</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="feature-title">1. Sdílejte svůj tip</h3>
+                    <p class="feature-text">Vyplňte jednoduchý formulář a sdílejte s námi svůj tip na výhodný nákup nebo službu.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="feature-title">2. Ověříme váš tip</h3>
+                    <p class="feature-text">Náš tým odborníků váš tip zkontroluje a ověří, že je skutečně výhodný pro ostatní.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3 class="feature-title">3. Získejte odměnu</h3>
+                    <p class="feature-text">Když na základě vašeho tipu někdo nakoupí, dostanete finanční odměnu ve výši 50% z naší provize.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Úspěšné příběhy -->
+    <section class="success-stories" id="uspesne-tipy">
+        <div class="container">
+            <div class="success-stories-header">
+                <h2 class="success-stories-title">Úspěšné tipy našich tipsařů</h2>
+                <p class="success-stories-subtitle">Podívejte se na nejúspěšnější tipy, které už pomohly mnoha lidem ušetřit</p>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/success-story-1.jpg" alt="Spokojený tipsař Tomáš">
+                    </div>
+                    <div class="story-content">
+                        <div class="story-amount">+ 5 200 Kč</div>
+                        <h3 class="story-name">Tomáš Novák</h3>
+                        <div class="story-details">Tip na levné letenky do New Yorku</div>
+                        <p class="story-text">"Našel jsem výhodnou nabídku letenek do USA. Díky TipZaOdměnu jsem svůj objev sdílel s ostatními a vydělal jsem si na vlastní letenku!"</p>
+                        <div class="story-purchased">
+                            <div class="purchase-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="purchase-text">26 lidí využilo tento tip</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/success-story-2.jpg" alt="Spokojená tipsařka Jana">
+                    </div>
+                    <div class="story-content">
+                        <div class="story-amount">+ 3 800 Kč</div>
+                        <h3 class="story-name">Jana Svobodová</h3>
+                        <div class="story-details">Slevový kód na elektroniku</div>
+                        <p class="story-text">"Objevila jsem nečekaný slevový kód na elektroniku. Díky TipZaOdměnu jsem pomohla ostatním ušetřit a sama jsem si přivydělala!"</p>
+                        <div class="story-purchased">
+                            <div class="purchase-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="purchase-text">19 lidí využilo tento tip</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="img/success-story-3.jpg" alt="Spokojený tipsař Martin">
+                    </div>
+                    <div class="story-content">
+                        <div class="story-amount">+ 7 400 Kč</div>
+                        <h3 class="story-name">Martin Dvořák</h3>
+                        <div class="story-details">Akce na sportovní vybavení</div>
+                        <p class="story-text">"Našel jsem skvělou akci na sportovní vybavení v novém e-shopu. Sdílel jsem ji přes TipZaOdměnu a získal jsem nečekaný přivýdělek!"</p>
+                        <div class="story-purchased">
+                            <div class="purchase-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="purchase-text">37 lidí využilo tento tip</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="stories-cta">
+                <a href="#formular" class="btn btn-primary btn-large">Chci také sdílet tip</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulář sekce -->
+    <section class="form-section" id="formular">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-content">
+                    <h2 class="form-title">Sdílejte svůj <span class="highlight">tip na výhodný nákup</span></h2>
+                    <p class="form-description">Našli jste výhodný produkt, službu nebo skvělou slevu? Podělte se o svůj objev a získejte finanční odměnu, když na jeho základě někdo nakoupí.</p>
+                    
+                    <div class="form-steps">
+                        <div class="form-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Vyplňte formulář</h4>
+                                <p>Uveďte všechny potřebné informace o produktu nebo službě, kterou jste našli.</p>
+                            </div>
+                        </div>
+                        <div class="form-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Přiložte odkaz a popis</h4>
+                                <p>Důležité je přidat přesný odkaz a detailně popsat, v čem spočívá výhodnost nabídky.</p>
+                            </div>
+                        </div>
+                        <div class="form-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Získejte svůj kód</h4>
+                                <p>Po ověření vám pošleme unikátní kód, díky kterému budeme sledovat a evidovat vaše odměny.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-testimonial">
+                        <p class="testimonial-text">Již několikrát jsem skrze TipZaOdměnu sdílel zajímavé nabídky. Systém je jednoduchý a odměny chodí pravidelně. Nejlepší způsob, jak spojit užitečné s výdělkem!</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="img/testimonial-avatar.jpg" alt="Petr Černý">
+                            </div>
+                            <div class="testimonial-name">Petr Černý, pravidelný tipsař</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-wrapper">
+                    <div class="form-header">
+                        <h3>Zaregistrujte svůj tip</h3>
+                        <p>Vyplňte následující formulář a začněte vydělávat</p>
+                    </div>
+                    <form id="tip-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Vaše jméno</label>
+                            <input type="text" id="name" class="form-control" placeholder="Jak vás máme oslovovat">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" id="email" class="form-control" placeholder="Pro zaslání vašeho kódu">
+                        </div>
+                        <div class="form-group">
+                            <label for="tip-title" class="form-label">Název tipu</label>
+                            <input type="text" id="tip-title" class="form-control" placeholder="Např. Sleva 50% na iPhone 14">
+                        </div>
+                        <div class="form-group">
+                            <label for="tip-link" class="form-label">Odkaz na nabídku</label>
+                            <input type="url" id="tip-link" class="form-control" placeholder="https://...">
+                        </div>
+                        <div class="form-group">
+                            <label for="tip-description" class="form-label">Popis nabídky</label>
+                            <textarea id="tip-description" class="form-control" rows="4" placeholder="V čem je nabídka výhodná, jak dlouho platí, případná omezení..."></textarea>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="terms" class="form-check-input">
+                            <label for="terms" class="form-check-label">Souhlasím s <a href="#">podmínkami služby</a> a se zpracováním osobních údajů.</label>
+                        </div>
+                        <button type="submit" class="form-submit">Odeslat tip</button>
+                    </form>
+                    <div class="form-footer">
+                        <p>Vaše údaje jsou v bezpečí. Nikdy je neprodáme třetím stranám.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ sekce -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="faq-header">
+                <h2 class="faq-title">Často kladené otázky</h2>
+                <p class="faq-subtitle">Odpovědi na nejčastější dotazy o tom, jak funguje TipZaOdměnu a jak můžete získat odměnu za své tipy</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Jak velká je odměna za tip?</h3>
+                        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Výše odměny se odvíjí od hodnoty nákupu realizovaného na základě vašeho tipu. Obecně platí, že dostáváte 50% z provize, kterou získáme od obchodníka. U většiny e-shopů je to mezi 5-10% z ceny nákupu.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Kdy dostanu svou odměnu?</h3>
+                        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Odměny vyplácíme vždy k 15. dni v měsíci za předchozí měsíc. Podmínkou je, že součet vašich odměn dosáhl alespoň 500 Kč. Pokud je částka nižší, přesouvá se do dalšího období.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Jaké tipy jsou přijímány?</h3>
+                        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Přijímáme tipy na jakékoliv výhodné nákupy zboží nebo služeb - slevy, akce, výprodeje, slevové kódy, cashback nabídky atd. Tip musí být aktuální, ověřitelný a skutečně výhodný pro potenciální kupující.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Jak se dozvím, že někdo nakoupil díky mému tipu?</h3>
+                        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Po schválení vašeho tipu vám zašleme unikátní sledovací kód, který umožňuje monitorovat všechny nákupy realizované skrze váš tip. V uživatelském rozhraní pak můžete sledovat statistiky svých tipů v reálném čase.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Mohu se stát pravidelným tipsařem?</h3>
+                        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ano, a dokonce to doporučujeme! Naši pravidelní tipsaři mají možnost získat VIP status, který jim přináší další výhody jako vyšší provize, přednostní zpracování tipů a možnost exkluzivních nabídek.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Je služba TipZaOdměnu zdarma?</h3>
+                        <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ano, služba je pro tipsaře zcela zdarma. Neplatíte žádné poplatky za registraci ani za sdílení tipů. Náš výdělek pochází z provizí od obchodníků, o které se s vámi dělíme.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2 class="footer-logo">TipZaOdměnu</h2>
+                    <p class="footer-tagline">Sdílejte své tipy na výhodné nákupy a získejte finanční odměnu.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3 class="footer-links-title">Navigace</h3>
+                        <ul class="footer-menu">
+                            <li><a href="#home">Domů</a></li>
+                            <li><a href="#jak-to-funguje">Jak to funguje</a></li>
+                            <li><a href="#uspesne-tipy">Úspěšné tipy</a></li>
+                            <li><a href="#formular">Poslat tip</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3 class="footer-links-title">Podpora</h3>
+                        <ul class="footer-menu">
+                            <li><a href="#">Kontakt</a></li>
+                            <li><a href="#">Podpora</a></li>
+                            <li><a href="#">Tipy a triky</a></li>
+                            <li><a href="#">Nejčastější dotazy</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3 class="footer-links-title">Právní informace</h3>
+                        <ul class="footer-menu">
+                            <li><a href="#">Obchodní podmínky</a></li>
+                            <li><a href="#">Ochrana osobních údajů</a></li>
+                            <li><a href="#">Cookies</a></li>
+                            <li><a href="#">GDPR</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">&copy; 2023 TipZaOdměnu.cz - Všechna práva vyhrazena.</div>
+                <div class="footer-made">Vytvořeno s <i class="fas fa-heart"></i> v České republice</div>
+            </div>
+                    <p class="footer-tagline">Sdílejte tipy, získejte odměnu</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-links-column">
+                        <h3 class="footer-links-title">Služba</h3>
+                        <ul class="footer-menu">
+                            <li><a href="#jak-to-funguje">Jak to funguje</a></li>
+                            <li><a href="#uspesne-tipy">Úspěšné tipy</a></li>
+                            <li><a href="#formular">Poslat tip</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3 class="footer-links-title">Informace</h3>
+                        <ul class="footer-menu">
+                            <li><a href="#">O nás</a></li>
+                            <li><a href="#">Podmínky služby</a></li>
+                            <li><a href="#">Ochrana soukromí</a></li>
+                            <li><a href="#">Cookies</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-column">
+                        <h3 class="footer-links-title">Kontakt</h3>
+                        <ul class="footer-menu">
+                            <li><a href="mailto:info@tipzaodmenu.cz">info@tipzaodmenu.cz</a></li>
+                            <li><a href="tel:+420777888999">+420 777 888 999</a></li>
+                            <li><a href="#">Kontaktní formulář</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 TipZaOdměnu.cz. Všechna práva vyhrazena.</p>
+                <p class="credits">Vytvořeno s <i class="fas fa-heart"></i> v České republice</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Plovoucí tlačítko pro rychlý tip -->
+    <div class="quick-tip-widget">
+        <button id="quick-tip-button" class="quick-tip-button">MÁM TIP</button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/modern-script.js"></script>
+</body>
+</html>

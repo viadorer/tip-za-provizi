@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Časté otázky - TipZaOdměnu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Dodatečné styly pro FAQ stránku */
+        .faq-section {
+            padding: 120px 0 80px;
+            background-color: var(--background-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .faq-section::before {
+            content: '';
+            position: absolute;
+            left: -150px;
+            top: -150px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 98, 0, 0.05) 0%, rgba(255, 98, 0, 0) 70%);
+            z-index: 0;
+        }
+        
+        .faq-section::after {
+            content: '';
+            position: absolute;
+            right: -150px;
+            bottom: -150px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(93, 16, 73, 0.05) 0%, rgba(93, 16, 73, 0) 70%);
+            z-index: 0;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            transform: translateY(-3px);
+        }
+        
+        .faq-question {
+            padding: 25px 30px;
+            background-color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            color: var(--secondary-color);
+            position: relative;
+        }
+        
+        .faq-question::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary-color), var(--accent-color));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            color: var(--primary-color);
+            background-color: rgba(255, 98, 0, 0.03);
+        }
+        
+        .faq-question:hover::before,
+        .faq-question.active::before {
+            opacity: 1;
+        }
+        
+        .faq-question.active {
+            color: var(--primary-color);
+            background-color: rgba(255, 98, 0, 0.05);
+        }
+        
+        .faq-question .icon {
+            width: 30px;
+            height: 30px;
+            background-color: rgba(255, 98, 0, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .faq-question.active .icon {
+            transform: rotate(180deg);
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .faq-answer {
+            padding: 0 30px 25px;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--dark-color);
+        }
+        
+        .faq-answer {
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-answer-content {
+            padding: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .faq-question.active + .faq-answer {
+            max-height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hlavní navigace -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">TipZaOdměnu.cz</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#jak-to-funguje">Jak to funguje</a></li>
+                <li><a href="index.html#kolik-dostanes">Kolik dostaneš</a></li>
+                <li><a href="index.html#kde-najit">Kde najít příležitost</a></li>
+                <li><a href="index.html#uspesni-tipari">Úspěšní tipaři</a></li>
+                <li><a href="index.html#formular">Dát tip</a></li>
+                <li><a href="faq.html" class="nav-button">Časté otázky</a></li>
+                <li><a href="login.html" class="nav-button primary">Můj účet</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FAQ sekce -->
+    <section class="faq-section">
+        <div class="container">
+            <h1>NEJČASTĚJŠÍ OTÁZKY (JEDNODUŠE VYSVĚTLENO)</h1>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Je to opravdu tak jednoduché?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Ano. Ty jen pošleš tip, my uděláme vše ostatní. Po prodeji dostaneš peníze. Bez háčků.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Kdy dostanu peníze za tip?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Do 7 dnů od dokončení prodeje. Peníze ti pošleme na účet, který nám sdělíš.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Co když majitel nakonec neprodá?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>V takovém případě bohužel odměna není. Ale neboj, máme 82% úspěšnost prodejů!</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Musím zařizovat prohlídky nebo papíry?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Ne. Ty jen dáš tip, o vše ostatní se postaráme my. Ty jen čekáš na peníze.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Je odměna zdaněná?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Odměnu ti posíláme v plné výši. Daňové povinnosti jsou na tvé straně.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Kolik nemovitostí můžu doporučit?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Neomezeně. Čím více tipů, tím více peněz můžeš získat.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Jak dlouho platí můj tip?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Tvůj tip platí 12 měsíců od zadání. Pokud v této době dojde k prodeji nemovitosti díky nám, dostaneš odměnu.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Musím znát přesnou cenu nemovitosti?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Ne, cenu za tebe zjistíme my. Tvým úkolem je jen poskytnout kontakt na prodávajícího.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Co když dá stejný tip více lidí?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Odměnu získá ten, kdo dal tip jako první. Proto neváhej a kontaktuj nás co nejdříve.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Mohu tipovat nemovitosti v zahraničí?</span>
+                        <span class="icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>V současné době se zaměřujeme pouze na nemovitosti v České republice a na Slovensku.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="index.html#formular" class="cta-button">MÁM TIP - CHCI ODMĚNU</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Kontakty</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +420 XXX XXX XXX</li>
+                        <li><i class="fas fa-envelope"></i> info@tipzaodmenu.cz</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ulice, Město</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Rychlé odkazy</h3>
+                    <ul>
+                        <li><a href="index.html#jak-to-funguje">Jak to funguje</a></li>
+                        <li><a href="index.html#kolik-dostanes">Kalkulačka odměny</a></li>
+                        <li><a href="index.html#uspesni-tipari">Úspěšné příběhy</a></li>
+                        <li><a href="faq.html">Často kladené dotazy</a></li>
+                        <li><a href="#">Věrnostní program</a></li>
+                        <li><a href="#">O nás</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Právní informace</h3>
+                    <ul>
+                        <li><a href="#">Zásady ochrany osobních údajů</a></li>
+                        <li><a href="#">Obchodní podmínky</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Sleduj nás</h3>
+                    <div class="social-media">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 TipZaOdměnu.cz - Všechna práva vyhrazena</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript pro FAQ -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile navigation toggle
+            const burger = document.querySelector('.burger');
+            const nav = document.querySelector('.nav-links');
+            
+            if (burger) {
+                burger.addEventListener('click', function() {
+                    nav.classList.toggle('active');
+                    burger.classList.toggle('toggle');
+                });
+            }
+            
+            // FAQ toggle functionality
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    // Close all other FAQ items
+                    faqQuestions.forEach(item => {
+                        if (item !== question) {
+                            item.classList.remove('active');
+                        }
+                    });
+                    
+                    // Toggle current FAQ item
+                    question.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -35,7 +35,7 @@
     <!-- Hero sekce -->
     <section class="hero" id="home">
         <div class="photo-gallery">
-            <div class="Snímek obrazovky 2025-03-24 v 20.26.51.png"></div>
+            
             <div class="photo photo-2"></div>
             <div class="photo photo-3"></div>
         </div>
@@ -555,7 +555,7 @@
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/main.js" defer></script>
     <!-- Floating action button -->
     <a href="#formular" class="floating-button">
         <div class="pulse-ring"></div>

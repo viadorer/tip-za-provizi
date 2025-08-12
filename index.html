@@ -4,9 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TipZaOdměnu - Jednoduše doporuč a získej odměnu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Získej odměnu za tip na prodej nemovitosti. Pošli kontakt, my prodáme, ty dostaneš peníze.">
+    <meta property="og:title" content="TipZaOdměnu - Jednoduše doporuč a získej odměnu">
+    <meta property="og:description" content="Stačí jeden tip na prodej nemovitosti a odměna je tvoje.">
+    <meta property="og:type" content="website">
 </head>
 <body>
     <!-- Hlavní navigace -->
@@ -34,11 +40,7 @@
 
     <!-- Hero sekce -->
     <section class="hero" id="home">
-        <div class="photo-gallery">
-            <div class="Snímek obrazovky 2025-03-24 v 20.26.51.png"></div>
-            <div class="photo photo-2"></div>
-            <div class="photo photo-3"></div>
-        </div>
+                    <div class="photo-gallery" aria-hidden="true"></div>
         <div class="container">
             <div class="hero-content">
                 <h1>JEDNODUŠE DOPORUČ A ZÍSKEJ ODMĚNU</h1>
@@ -82,7 +84,7 @@
                 <a href="#formular" class="cta-button">ZÍSKAT ODMĚNU SNADNO A RYCHLE</a>
             </div>
             <div class="hero-image">
-                <img src="Snímek obrazovky 2025-03-24 v 20.26.51.png" alt="Spokojený klient s odměnou" class="main-hero-image">
+                <img src="img/pilot-428894_1280.jpg" alt="Spokojený klient s odměnou" class="main-hero-image" loading="lazy" width="600" height="400">
                 <div class="hero-card">
                     <div class="hero-card-amount">15-20 tis. Kč</div>
                     <div class="hero-card-title">Průměrná odměna za tip</div>
@@ -182,21 +184,21 @@
                 </div>
             </div>
             
-            <p class="calculator-note">Odměna je 10% z provize. po dokončení obchodu an tvůj účet.</p>
+            <p class="calculator-note">Odměna je 10 % z provize, vyplacená po dokončení obchodu na tvůj účet.</p>
             
             <a href="#formular" class="cta-button">CHCI TUTO ODMĚNU</a>
         </div>
     </section>
 
     <!-- Kde najít příležitost -->
-    <section class="opportunities" id="kde-najit">
+    <section class="opportunities" id="kde-najit" aria-labelledby="kde-najit-nadpis">
         <div class="container">
-            <h2>KDO VE TVÉM OKOLÍ PRODÁVÁ?</h2>
+            <h2 id="kde-najit-nadpis">KDO VE TVÉM OKOLÍ PRODÁVÁ?</h2>
             
             <div class="opportunity-cards">
                 <div class="opportunity-card">
                     <div class="opportunity-image">
-                        <img src="img/u9534644866_photorealistic_portrait_of_an_average_looking_Cze_80bd6c83-54d3-4107-9872-4517541ea81b_3.png" alt="Rodina a přátelé">
+                        <img src="img/u9534644866_photorealistic_portrait_of_an_average_looking_Cze_80bd6c83-54d3-4107-9872-4517541ea81b_3.png" alt="Rodina a přátelé" loading="lazy">
                     </div>
                     <h3>RODINA A PŘÁTELÉ</h3>
                     <p>Tvoje teta prodává chatu? Kamarád byt? Řekni nám to.</p>
@@ -204,7 +206,7 @@
                 
                 <div class="opportunity-card">
                     <div class="opportunity-image">
-                        <img src="img/u9534644866_photorealistic_portrait_of_an_ordinary_Czech_man__1c520bf9-f7af-46dc-ad14-2961023da632_2.png" alt="Sousedé">
+                        <img src="img/u9534644866_photorealistic_portrait_of_an_ordinary_Czech_man__1c520bf9-f7af-46dc-ad14-2961023da632_2.png" alt="Sousedé" loading="lazy">
                     </div>
                     <h3>SOUSEDÉ</h3>
                     <p>Vyvěsil soused ceduli "Na prodej"? Dej nám vědět a vydělej.</p>
@@ -212,7 +214,7 @@
                 
                 <div class="opportunity-card">
                     <div class="opportunity-image">
-                        <img src="img/u9534644866_Ive_been_dreaming_about_owning_a_motorcycle_since_32f00434-30a9-442a-aed2-4ee0319729c8_0.png" alt="Kolegové">
+                        <img src="img/u9534644866_Ive_been_dreaming_about_owning_a_motorcycle_since_32f00434-30a9-442a-aed2-4ee0319729c8_0.png" alt="Kolegové" loading="lazy">
                     </div>
                     <h3>KOLEGOVÉ</h3>
                     <p>Zaslechl jsi v práci o prodeji? Proměň informaci v peníze.</p>
@@ -220,7 +222,7 @@
                 
                 <div class="opportunity-card">
                     <div class="opportunity-image">
-                        <img src="img/u9534644866_Ive_been_dreaming_about_owning_a_motorcycle_since_32f00434-30a9-442a-aed2-4ee0319729c8_1.png" alt="Kdokoliv">
+                        <img src="img/u9534644866_Ive_been_dreaming_about_owning_a_motorcycle_since_32f00434-30a9-442a-aed2-4ee0319729c8_1.png" alt="Kdokoliv" loading="lazy">
                     </div>
                     <h3>KDOKOLIV</h3>
                     <p>I náhodná zmínka v obchodě může znamenat peníze pro tebe.</p>
@@ -242,7 +244,7 @@
                         <div class="purchase-icon"><i class="fas fa-motorcycle"></i></div>
                         <div class="purchase-name">Nová motorka</div>
                         <div class="purchase-image">
-                            <img src="img/u9534644866_Ive_been_dreaming_about_owning_a_motorcycle_since_32f00434-30a9-442a-aed2-4ee0319729c8_0.png" alt="Nová motorka" width="200">
+                            <img src="img/u9534644866_Ive_been_dreaming_about_owning_a_motorcycle_since_32f00434-30a9-442a-aed2-4ee0319729c8_0.png" alt="Nová motorka" width="200" loading="lazy">
                         </div>
                     </div>
                     <div class="story-content">
@@ -266,7 +268,7 @@
                         <div class="purchase-icon"><i class="fas fa-plane"></i></div>
                         <div class="purchase-name">Dovolená u moře</div>
                         <div class="purchase-image">
-                            <img src="img/pilot-1021_1280.jpg" alt="Dovolená u moře" width="200">
+                            <img src="img/pilot-1021_1280.jpg" alt="Dovolená u moře" width="200" loading="lazy">
                         </div>
                     </div>
                     <div class="story-content">
@@ -290,7 +292,7 @@
                         <div class="purchase-icon"><i class="fas fa-laptop"></i></div>
                         <div class="purchase-name">Herní počítač</div>
                         <div class="purchase-image">
-                            <img src="img/drone-3453361_1280.jpg" alt="Herní počítač" width="200">
+                            <img src="img/drone-3453361_1280.jpg" alt="Herní počítač" width="200" loading="lazy">
                         </div>
                     </div>
                     <div class="story-content">
@@ -488,10 +490,10 @@
                 <div class="footer-column">
                     <h3>Sociální sítě</h3>
                     <div class="social-icons">
-                        <a href="#"><i class="fab fa-facebook-square"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-tiktok"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
             </div>
@@ -500,9 +502,9 @@
                 <p>&copy; 2025 TipZaOdměnu.cz. Všechna práva vyhrazena.</p>
             </div>
         </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+        </footer>
+ 
+    <script src="js/main.js" defer></script>
     <!-- Floating action button -->
     <a href="#formular" class="floating-button">
         <div class="pulse-ring"></div>

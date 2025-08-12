@@ -5,8 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TipZaOdměnu.cz - Tipy na výhodné nákupy</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="css/modern-style.css">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="description" content="Sdílejte své tipy na výhodné nákupy a získejte finanční odměnu.">
+    <meta property="og:title" content="TipZaOdměnu - Sdílej tip a získej odměnu">
+    <meta property="og:description" content="Najdi výhodnou nabídku, pošli tip, získej odměnu.">
+    <meta property="og:type" content="website">
 </head>
 <body>
     <!-- Navigace -->
@@ -20,15 +26,16 @@
                 <a href="#faq" class="navbar-link">FAQ</a>
             </div>
             <a href="#formular" class="navbar-cta">Mám tip</a>
-            <button class="mobile-menu-toggle">
+            <button class="mobile-menu-btn">
                 <i class="fas fa-bars"></i>
             </button>
+            <div class="mobile-menu"></div>
         </div>
     </nav>
 
     <!-- Hero sekce -->
     <section class="hero" id="home">
-        <img src="img/hero-background.jpg" alt="Hero pozadí" class="hero-background">
+        <img src="img/pilot-428894_1280.jpg" alt="Hero pozadí" class="hero-background" loading="lazy">
         <div class="hero-content">
             <h1 class="hero-title">Sdílejte své tipy a <span class="highlight">získejte odměnu</span></h1>
             <p class="hero-subtitle">Našli jste výhodný produkt nebo službu? Podělte se o svůj tip a pokud na jeho základě někdo nakoupí, dostanete finanční odměnu.</p>
@@ -96,7 +103,7 @@
             <div class="stories-grid">
                 <div class="story-card">
                     <div class="story-image">
-                        <img src="img/success-story-1.jpg" alt="Spokojený tipsař Tomáš">
+                        <img src="img/man-2604149_1280.jpg" alt="Spokojený tipsař Tomáš" loading="lazy">
                     </div>
                     <div class="story-content">
                         <div class="story-amount">+ 5 200 Kč</div>
@@ -113,7 +120,7 @@
                 </div>
                 <div class="story-card">
                     <div class="story-image">
-                        <img src="img/success-story-2.jpg" alt="Spokojená tipsařka Jana">
+                        <img src="img/pilot-1021_1280.jpg" alt="Spokojená tipsařka Jana" loading="lazy">
                     </div>
                     <div class="story-content">
                         <div class="story-amount">+ 3 800 Kč</div>
@@ -130,7 +137,7 @@
                 </div>
                 <div class="story-card">
                     <div class="story-image">
-                        <img src="img/success-story-3.jpg" alt="Spokojený tipsař Martin">
+                        <img src="img/drone-3453361_1280.jpg" alt="Spokojený tipsař Martin" loading="lazy">
                     </div>
                     <div class="story-content">
                         <div class="story-amount">+ 7 400 Kč</div>
@@ -351,43 +358,7 @@
                 <div class="footer-copyright">&copy; 2023 TipZaOdměnu.cz - Všechna práva vyhrazena.</div>
                 <div class="footer-made">Vytvořeno s <i class="fas fa-heart"></i> v České republice</div>
             </div>
-                    <p class="footer-tagline">Sdílejte tipy, získejte odměnu</p>
-                    <div class="footer-social">
-                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-links-column">
-                        <h3 class="footer-links-title">Služba</h3>
-                        <ul class="footer-menu">
-                            <li><a href="#jak-to-funguje">Jak to funguje</a></li>
-                            <li><a href="#uspesne-tipy">Úspěšné tipy</a></li>
-                            <li><a href="#formular">Poslat tip</a></li>
-                            <li><a href="#faq">FAQ</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-links-column">
-                        <h3 class="footer-links-title">Informace</h3>
-                        <ul class="footer-menu">
-                            <li><a href="#">O nás</a></li>
-                            <li><a href="#">Podmínky služby</a></li>
-                            <li><a href="#">Ochrana soukromí</a></li>
-                            <li><a href="#">Cookies</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-links-column">
-                        <h3 class="footer-links-title">Kontakt</h3>
-                        <ul class="footer-menu">
-                            <li><a href="mailto:info@tipzaodmenu.cz">info@tipzaodmenu.cz</a></li>
-                            <li><a href="tel:+420777888999">+420 777 888 999</a></li>
-                            <li><a href="#">Kontaktní formulář</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+
             <div class="footer-bottom">
                 <p class="copyright">© 2025 TipZaOdměnu.cz. Všechna práva vyhrazena.</p>
                 <p class="credits">Vytvořeno s <i class="fas fa-heart"></i> v České republice</p>
@@ -401,7 +372,6 @@
     </div>
 
     <!-- JavaScript -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="js/modern-script.js"></script>
+    <script src="js/modern-script.js" defer></script>
 </body>
 </html>
